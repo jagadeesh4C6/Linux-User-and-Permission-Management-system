@@ -1,0 +1,10 @@
+mkdir jaggu
+cd jaggu
+touch file.txt
+sudo useradd -m newuser_00
+sudo groupadd mygroup_00
+sudo usermod -aG mygroup_00 newuser_00
+sudo touch /home/newuser_00/testfile.txt
+sudo chown newuser_00:mygroup_00 /home/newuser_00/testfile.txt
+sudo chmod 640 /home/jaggu/file.txt
+ls -l /home/newuser_00
